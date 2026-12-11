@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "mio_client_bridge",
+  "version": "1.0.0-26.2",
+  "name": "MioClientBridge",
+  "description": "Lightweight client mod for LengPer 26.2 MioPlugin asset streaming, HUD, keybinds & FX.",
+  "authors": ["McLingLeng"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["org.lengper.mioclient.MioClientBridgeMod"]
+  }
+}

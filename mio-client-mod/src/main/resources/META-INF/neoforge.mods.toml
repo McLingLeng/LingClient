@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="mio_client_bridge"
+version="1.0.0-26.2"
+displayName="MioClientBridge"
+description="Lightweight client mod for LengPer 26.2 MioPlugin asset streaming, HUD, keybinds & FX."
